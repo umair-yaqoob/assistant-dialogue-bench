@@ -1,0 +1,10 @@
+{
+  "name": "llm-dialogue-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small portfolio repo for LLM dialogue generation, tool-use simulation, and structured evaluation assets.",
+  "scripts": {
+    "validate": "node scripts/validate_samples.js"
+  }
+}
+
